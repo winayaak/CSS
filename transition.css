@@ -1,0 +1,20 @@
+.container{
+    height: 100vh;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+
+.container >a{
+    text-decoration: none;
+    padding: 20px,20px;
+    border: 2px,solid,red;
+    color: brown;
+    transition-property: all;
+    transition-duration: 1s;
+    transition-timing-function: ease-in;
+}
+.container >a:hover{
+    background-color: brown;
+    color: teal;
+}
