@@ -1,0 +1,51 @@
+body{
+    margin: 0;
+}
+main{
+    padding-top: 20px;
+}
+nav{
+    height: 80px;
+    background-color: beige;
+    position: fixed;
+    z-index: 2;
+    width: 100%;
+    top:0;
+    text-align: center;
+}
+.s1{
+    height: 300px;
+    width: 100%;
+    position: relative;
+    background: linear-gradient(rgb(240, 149, 149),rgb(244, 194, 102),rgb(243, 243, 88));
+    margin-left: 20px;
+}
+.s2{
+    height: 100px;
+    width: 200px;
+    position: absolute;
+    right: 10px;
+    top: 10px;
+    background-color: lightblue;
+    padding: 20px;
+    border: 2px,solid,black;
+}
+s3{
+    position: sticky;
+    height: 100px;
+    width: 200px;
+    font-size: 20px;
+    color: red;
+    background-color: yellow;
+    padding: 20px;
+    top: 10px;
+   
+    margin-left: auto;
+    z-index: 3;
+}
+footer{
+    position: static;
+    background-color: green;
+    text-align: center;
+    padding: 20px;
+}
