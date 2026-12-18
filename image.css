@@ -1,0 +1,12 @@
+*{
+    margin: 0;
+}
+div{
+    height: 100vh;
+    background-image: url("https://c.ndtvimg.com/2025-09/ll1m7qs8_max-verstappen_625x300_06_September_25.jpg?im=FeatureCrop,algorithm=dnn,width=1200,height=738")  ;
+    background-repeat: no-repeat;
+
+    background-position: top;
+    background-size: cover;
+    background-attachment: fixed;
+}
