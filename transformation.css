@@ -1,0 +1,17 @@
+.container{
+    height: 100vh;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+.container > div{
+    background: cyan;
+    height: 300px;
+    width: 300px;
+    /* transform:translateX(200px); */
+    /* transform: translateY(200px); */
+    /* transform: translate(100px,-50px); */
+    /* transform: rotate(40deg); */
+    /* transform: scale(2,1); */
+    /* transform: skew(40deg); */
+}
