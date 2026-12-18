@@ -1,0 +1,45 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <style>
+        body{
+            margin: 0;
+        }
+        nav{
+            width: 100%;
+            background-color: black;
+            padding: 20px;
+            display: flex;
+            justify-content: space-evenly;
+
+        }
+        a{
+            text-decoration: none;
+            color: white;
+        }
+        @media (max-width:500px){
+            nav{
+                display: flex;
+                flex-direction: column;
+                padding: 20px,0;
+                align-items: center;
+            }
+            a{
+                text-align: center;
+                border: 2px,solid,white;
+            }
+        }
+    </style>
+</head>
+<body>
+    <nav>
+        <a href="">HOME</a>
+        <a href="">ABOUT US</a>
+        <a href="">CONTACT US</a>
+        <a href="">REGISTER</a>
+    </nav>
+</body>
+</html>
