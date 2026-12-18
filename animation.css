@@ -1,0 +1,35 @@
+.container{
+    height: 100vh;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+.container> div{
+    background-color: darkblue;
+    width: 300px;
+    height: 300px;
+    animation-name: Vinayak;
+    animation-duration: 4s;
+}
+@keyframes Vinayak {
+    0%{
+        transform: scale(2);
+    }
+    25%{
+        transform: scale(0.2) skew(20deg);
+        background-color: cyan;
+        
+
+    }
+    50%{
+        background-color: purple;
+        transform: skew(40deg);
+        border-radius: 50%;
+    }
+    100%{
+        background: darkblue;
+        transform: scale(1);
+        border-radius: 0;
+    }
+    
+}
