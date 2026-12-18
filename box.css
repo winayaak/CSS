@@ -1,0 +1,19 @@
+body{
+    background: linear-gradient(to right,yellow,orange);
+}
+div{
+    margin-left: 30%;
+    margin-right: 30%;
+    margin-top: 300px;
+    border: 5px   coral solid;
+    font-style: normal;
+    color:white;
+    font-weight: bolder;
+    font-size: x-large;
+    padding: 50px;
+    padding-left: 90px;
+    background-color: darkgoldenrod;
+    outline: 7px solid red;
+    border-radius: 30%;
+
+}
