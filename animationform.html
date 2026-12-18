@@ -1,0 +1,131 @@
+<!DOCTYPE html>
+<html>
+
+<head>
+
+    <title>CSS Form</title>
+
+    <style>
+
+       body {
+            margin: 0;
+            padding: 20px;
+
+            background: linear-gradient(
+                120deg,
+                rgb(239, 239, 139),
+                rgb(236, 200, 133),
+                rgb(132, 216, 236),
+                rgb(235, 194, 235)
+            );
+
+            background-size: 400% 400%;
+
+            animation: gd 5s ease infinite;
+        }
+
+
+        
+
+        @keyframes gd {
+
+            0%, 100% {
+                background-position: 0% 50%;
+            }
+
+            50% {
+                background-position: 100% 50%;
+            }
+
+        }
+
+        .container {
+            max-width: 500px;
+            margin: auto;
+            margin-top: 100px;
+            padding: 20px;
+
+            /*background-color: white;*/
+
+            box-shadow: 0px 8px 32px black;
+
+            border-radius: 10px;
+        }
+
+        h2 {
+            text-align: center;
+        }
+
+        form {
+            display: flex;
+            flex-direction: column;
+            gap: 10px;
+        }
+
+        input,
+        select,
+        textarea {
+            padding: 10px;
+        }
+
+        button {
+            padding: 10px;
+            background-color: blue;
+            color: white;
+        }
+        input:hover{
+            background-color: lightblue;
+            transition: transform 2s ease;
+
+            transform:scale(1.2)
+        }
+       
+        button:hover{
+            background-color: green;
+            transition: transform 2s ease;
+
+            transform:scale(1.2)
+        }
+
+    </style>
+
+</head>
+
+
+<body>
+
+    <div class="container">
+
+        <h2>Student Form</h2>
+
+        <form>
+
+            <label>Name</label>
+            <input type="text">
+
+            <label>Email</label>
+            <input type="email">
+
+            <label>Course</label>
+
+            <select>
+
+                <option>Java</option>
+                <option>Python</option>
+                <option>MERN</option>
+
+            </select>
+
+            <label>Message</label>
+
+            <textarea></textarea>
+
+            <button>Submit</button>
+
+        </form>
+
+    </div>
+
+</body>
+
+</html>
