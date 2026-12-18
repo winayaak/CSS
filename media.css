@@ -1,0 +1,24 @@
+body{
+    background-color: coral;
+}
+@media screen and(max-width:1000px) {
+    body{
+        background-color: blue;
+    }
+}
+@media screen and (max-width:700px){
+    body{
+        background-color: red;
+        font-size: xx-large;
+    }
+
+}
+@media screen and (max-width:500px) {
+    body{
+        background: white;
+    }
+    h1{
+        border: 2px,blue,dotted;
+    }
+    
+}
