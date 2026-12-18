@@ -1,0 +1,83 @@
+<!DOCTYPE html>
+<html>
+
+<head>
+
+    <title>Orientation Video</title>
+
+    <style>
+
+
+        .portrait-video {
+            display: none;
+        }
+
+
+       
+
+        .landscape-video {
+            display: none;
+        }
+
+
+        
+
+        @media (orientation: portrait) {
+
+            .portrait-video {
+                display: block;
+            }
+
+        }
+
+
+        
+
+        @media (orientation: landscape) {
+
+            .landscape-video {
+                display: block;
+            }
+
+        }
+
+    </style>
+
+</head>
+
+
+<body>
+
+    <h2>My Video</h2>
+
+
+    
+
+    <video
+        class="portrait-video"
+        width="400"
+        height="300"
+        controls>
+
+        <source src="portrait.mp4" type="video/mp4">
+
+    </video>
+
+
+    
+
+    <video
+        class="landscape-video"
+        width="600"
+        height="300"
+        controls>
+
+        <source src="landscape.mp4" type="video/mp4">
+
+    </video>
+
+
+
+</body>
+
+</html>
