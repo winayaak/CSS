@@ -1,0 +1,101 @@
+<!DOCTYPE html>
+<html>
+<head>
+     <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Travel Website</title>
+
+    <style>
+
+        body {
+            margin: 0;
+            font-family: Arial;
+        }
+
+       
+
+        .navbar {
+            display: flex;
+            justify-content: center;
+            gap: 30px;
+            padding: 20px;
+            background-color: lightblue;
+        }
+
+         a {
+            text-decoration: none;
+            font-size: 18px;
+        }
+
+
+       
+
+        .cards {
+            display: flex;
+            justify-content: center;
+            gap: 20px;
+            padding: 30px;
+        }
+
+        .card {
+            width: 250px;
+            padding: 20px;
+            border: 1px solid black;
+            text-align: center;
+        }
+
+
+       
+
+        @media (max-width: 600px) {
+
+            .cards {
+                flex-direction: column;
+                align-items: center;
+            }
+
+        }
+
+    </style>
+</head>
+
+<body>
+
+    <div class="navbar">
+
+        <a href="home.html">Home</a>
+        <a href="about.html">About Us</a>
+        <a href="contact.html">Contact Us</a>
+
+    </div>
+
+
+    <div class="cards">
+
+        <div class="card">
+            <h2>Paris</h2>
+            <p>
+                Explore beautiful places, famous landmarks
+                and amazing food in Paris.
+            </p>
+        </div>
+
+        <div class="card">
+            <h2>Bali</h2>
+            <p>
+                Enjoy beautiful beaches, nature,
+                culture and exciting adventures.
+            </p>
+        </div>
+
+        <div class="card">
+            <h2>New Zealand</h2>
+            <p>
+                Discover mountains, lakes,
+                forests and breathtaking landscapes.
+            </p>
+        </div>
+
+    </div>
+
+</body>
+</html>
