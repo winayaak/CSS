@@ -1,0 +1,19 @@
+h1{
+    font-family: cursive;
+    font-size: 20px;
+    text-transform:uppercase;
+    text-decoration: line-through;
+    text-align: center;
+}
+p{
+    font-size: 30px;
+    text-decoration:  underline dotted;
+    font-family:'Courier New', Courier, monospace;
+    letter-spacing: 1px;
+    word-spacing: 5px;
+    line-height: 30px;
+    font-weight: normal;
+    font-variant: small-caps;
+    text-shadow:2px 2px 5px  rgba(120, 200, 150, 3);
+    text-transform: capitalize;
+}
