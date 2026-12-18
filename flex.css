@@ -1,0 +1,130 @@
+body{
+    margin: 20px;
+    background-color:cornsilk;
+}
+
+h2{
+    margin-top: 40px;
+}
+.box{
+    width: 80px;
+    height: 60px;
+    margin: 10px;
+    font-weight: bolder;
+    padding: 5px;
+    flex-shrink:0;
+}
+.red{
+    background: red;
+}
+.blue{
+    background: blue;
+}
+.yellow{
+    background: yellow;
+}
+
+.container1,.container2,.container3,.container4,.container5,.container6,.container7,.container8,.container9,.container10,
+.container11,.container12,.container13,.container14,.container15,.container16,.container17,.container18,.container19{
+    display: flex;
+    background: lightgray;
+    height: 180px;
+    margin-bottom: 25px;
+}
+.container1{
+    flex-direction: row;
+}
+.container2{
+    flex-direction: column;
+   
+    height: 300px;
+}
+.container3{
+    flex-direction: row-reverse;
+}
+.container4{
+    flex-direction: column-reverse;
+    height: 300px;
+}
+.container5{
+    justify-content: flex-start;
+}
+.container6{
+    justify-content: flex-end;
+}
+.container7{
+    justify-content: center;
+}
+.container8{
+    justify-content: space-around;
+}
+.container9{
+    justify-content: space-between;
+}
+.container10{
+    justify-content: space-evenly;
+}
+.container11{
+    align-items: flex-start;
+}
+.container12{
+    align-items: flex-end;
+}
+.container13{
+    align-items: center;
+}
+.container14{
+    align-items: stretch;
+}
+.container14 .box{
+    height: auto;
+}
+.container15{
+    flex-wrap: nowrap;
+    overflow-x: auto;
+}
+.container16{
+    flex-wrap: wrap;
+    height: auto;
+}
+.container17{
+    flex-wrap: wrap-reverse;
+    height: auto;
+}
+.box1,.box2,.box3{
+    width: 80px;
+    height: 60px;
+    color: white;
+    font-weight: bold;
+    text-align: center;
+    margin: 10px;
+    line-height: 60px;
+}
+.box1{
+    background: red;
+    order:2
+}
+.box2{
+    background: yellow;
+    color: black;
+    order: 3;
+}
+.box3{
+    background: blue;
+    order: 1;
+}
+.container18{
+    display: flex;
+}
+.container19{
+    display: flex;
+}
+.container19 .box1{
+    flex-grow: 1;
+}
+.container19 .box2{
+    flex-grow: 2;
+}
+.container19 .box3{
+    flex-grow: 3;
+}
