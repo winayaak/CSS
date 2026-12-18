@@ -1,0 +1,232 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+
+    <meta name="viewport"
+        content="width=device-width, initial-scale=1.0">
+
+    <title>CSS Table</title>
+
+    <style>
+
+        body {
+            margin: 0;
+            padding: 20px;
+
+            background: linear-gradient(
+                120deg,
+                rgb(239, 239, 139),
+                rgb(236, 200, 133),
+                rgb(132, 216, 236),
+                rgb(235, 194, 235)
+            );
+
+            background-size: 400% 400%;
+
+            animation: gd 5s ease infinite;
+        }
+
+
+        
+
+        @keyframes gd {
+
+            0%, 100% {
+                background-position: 0% 50%;
+            }
+
+            50% {
+                background-position: 100% 50%;
+            }
+
+        }
+
+
+        
+
+        .container {
+
+            max-width: 1000px;
+
+            margin: auto;
+            margin-top: 100px;
+
+            padding: 20px;
+
+            border-radius: 10px;
+
+            box-shadow: 0px 8px 32px black;
+
+           
+        }
+
+
+       
+
+        table {
+
+            width: 100%;
+
+            text-align: center;
+
+            border-collapse: collapse;
+        }
+
+
+       
+
+        td,
+        th {
+
+            padding: 20px;
+
+            border: 2px solid black;
+        }
+
+
+       
+
+        th {
+
+            background-color: rgb(122, 122, 227);
+
+            color: white;
+        }
+
+
+        
+
+        td::before {
+
+            content: "📌 ";
+
+        }
+
+
+        
+
+        th::before {
+
+            content: "⭐ ";
+
+        }
+
+
+        
+
+        tr:nth-child(odd) {
+
+            background-color: rgba(
+                169,
+                237,
+                237,
+                0.699
+            );
+        }
+
+
+        
+
+        tr:nth-child(even) {
+
+            background-color: rgba(
+                122,
+                122,
+                227,
+                0.479
+            );
+        }
+
+
+        
+
+        td:hover {
+
+            transition: transform 2s ease;
+
+            transform: rotate(360deg);
+
+        }
+        th:hover {
+            
+            transition: transform 2s ease;
+
+            transform:scale(1.2)
+        }
+
+    </style>
+
+</head>
+
+
+<body>
+
+    <div class="container">
+
+        <h2>Student Information</h2>
+
+        <table>
+
+            <tr>
+
+                <th>Name</th>
+
+                <th>Course</th>
+
+                <th>City</th>
+
+            </tr>
+
+
+            <tr>
+
+                <td>Vinayak</td>
+
+                <td>Java</td>
+
+                <td>Mumbai</td>
+
+            </tr>
+
+
+            <tr>
+
+                <td>Rahul</td>
+
+                <td>Python</td>
+
+                <td>Pune</td>
+
+            </tr>
+
+
+            <tr>
+
+                <td>Ajay</td>
+
+                <td>MERN</td>
+
+                <td>Nashik</td>
+
+            </tr>
+
+
+            <tr>
+
+                <td>Rohit</td>
+
+                <td>Java</td>
+
+                <td>Thane</td>
+
+            </tr>
+
+        </table>
+
+    </div>
+
+</body>
+
+</html>
